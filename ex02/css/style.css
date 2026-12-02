@@ -1,15 +1,5 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  background: #e9dcb8;
-}
-
 body {
-  font-family: "Segoe UI", Arial, sans-serif;
+  font-family: 'Time new roman','Times New Roman', Times, serif;
   background: linear-gradient(180deg, #f6eed8 0%, #e9dcb8 100%);
   min-height: 100vh;
   display: flex;
@@ -34,7 +24,7 @@ body {
   font-size: 26px;
   text-align: center;
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: 'Times New Roman', Times, serif;
   margin-bottom: 20px;
   line-height: 1.4;
 }
@@ -76,3 +66,5 @@ body {
     margin: 0 auto 16px;
   }
 }
+
+
