@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e9ecef;
+    padding: 30px 15px;
+    color: #111111;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Khung trang chính */
+.khung-km {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Dải tiêu đề chính */
+.khung-km header {
+    background-color: #C8102E;
+    color: #FFFFFF;
+    padding: 14px;
+    text-align: center;
+}
+
+.khung-km header h1 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* Dải tiêu đề phụ */
+.dai-phu {
+    background-color: #FBE3E8;
+    color: #C8102E;
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+/* Phần thân chia 2 cột */
+.noi-dung {
+    display: flex;
+    padding: 22px 24px 30px;
+}
+
+.cot {
+    flex: 1;
+}
+
+/* Vạch phân cách dọc ở giữa */
+.cot-trai {
+    padding-right: 20px;
+    border-right: 1px solid #d9d9d9;
+}
+
+.cot-phai {
+    padding-left: 20px;
+}
+
+/* Ảnh nổi góc phải trên của cột */
+.anh-sp {
+    float: right;
+    width: 165px;
+    margin: 0 0 10px 14px;
+}
+
+/* Tiêu đề từng mục */
+.cot h2 {
+    color: #C8102E;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    margin-top: 14px;
+}
+
+.cot h2:first-of-type {
+    margin-top: 0;
+}
+
+.o-vuong {
+    font-size: 13px;
+    margin-right: 4px;
+}
+
+/* Danh sách nội dung */
+.cot ul {
+    padding-left: 20px;
+}
+
+.cot ul li {
+    margin-bottom: 6px;
+}
