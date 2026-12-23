@@ -1,0 +1,73 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 16px;
+    background: #e8e9eb;
+    font-family: Times New Roman, Times, serif;
+}
+
+.khung-dong-ho {
+    width: 750px;
+    max-width: 100%;
+    min-height: 455px;
+    margin: 0 auto;
+    padding-bottom: 1px;
+    background: #f1f2f5;
+}
+
+.dong-ho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(3px, 1.2vw, 12px);
+    width: 100%;
+    min-height: 246px;
+    padding: 24px;
+    border-radius: 24px;
+    background: #000;
+}
+
+.chu-so {
+    display: block;
+    width: clamp(32px, 8vw, 72px);
+    height: auto;
+    image-rendering: pixelated;
+}
+
+.dau-hai-cham {
+    display: block;
+    width: clamp(16px, 4vw, 36px);
+    height: auto;
+    image-rendering: pixelated;
+}
+
+.loi-chao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 140px;
+    margin: 68px 48px 0;
+    padding: 16px;
+    border-radius: 22px;
+    background: #fff;
+    color: #cc2029;
+    font-family: Times New Roman, Times, serif;
+    font-size: clamp(30px, 8vw, 76px);
+    text-align: center;
+}
+
+@media (max-width: 520px) {
+    .khung-dong-ho {
+        min-height: 360px;
+    }
+
+    .dong-ho {
+        min-height: 180px;
+        padding: 16px 8px;
+    }
+
+    .loi-chao {
+        min-height: 110px;
+        margin: 48px 14px 0;
+    }
+}
