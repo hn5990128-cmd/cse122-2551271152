@@ -8,7 +8,7 @@ Mã sinh viên: 2551271152
 
 ## 2. Cấu trúc thư mục
 
-text
+```text
 ex13/
 ├── index.html
 ├── css/
@@ -18,6 +18,7 @@ ex13/
 └── images/
     ├── 00.gif ... 09.gif
     └── haicham.gif
+```
 
 ## 3. index.html
 

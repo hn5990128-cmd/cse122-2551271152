@@ -3,7 +3,7 @@ body {
     margin: 0;
     padding: 16px;
     background: #e8e9eb;
-    font-family: Times New Roman, Times, serif;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .khung-dong-ho {
@@ -51,7 +51,7 @@ body {
     border-radius: 22px;
     background: #fff;
     color: #cc2029;
-    font-family: Times New Roman, Times, serif;
+    font-family: Georgia, "Times New Roman", serif;
     font-size: clamp(30px, 8vw, 76px);
     text-align: center;
 }
