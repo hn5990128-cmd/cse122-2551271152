@@ -6,7 +6,7 @@
 - Mã sinh viên: 2551271152
 - Lớp: 67ANM1
 
-## 2. Giới thiệu
+## 2. Giới thiệu trang web 
 
 Trang web tạo mẫu hồ sơ cá nhân dạng CV cho sinh viên ngành Công nghệ thông tin. Giao diện chia thành hai cột: cột trái hiển thị tên, ảnh đại diện chữ cái, nghề nghiệp mong muốn và thông tin liên hệ; cột phải hiển thị giới thiệu, kỹ năng, học vấn và liên kết.
 
