@@ -2,8 +2,8 @@
 
 ## 1. Thông tin sinh viên
 
-- Họ và tên: Nguyễn Minh Anh
-- Mã sinh viên: 2551271116
+- Họ và tên: Nguyễn Thị Hòa
+- Mã sinh viên: 2551271152
 
 ## 2. Giới thiệu
 
