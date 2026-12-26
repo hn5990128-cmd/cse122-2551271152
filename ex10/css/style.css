@@ -148,13 +148,22 @@ header p {
     background-color: #e2e8f0;
     color: #334155;
 }
+
 @media (max-width: 600px) {
-    .banner {
-        padding: 16px;
+    body {
+        padding: 20px 12px;
     }
 
-    img {
-        width: 100%;
-        float: none;
+    header {
+        padding: 18px 20px;
+    }
+
+    .noi-dung-form {
+        padding: 20px;
+    }
+
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+        gap: 16px;
     }
 }
